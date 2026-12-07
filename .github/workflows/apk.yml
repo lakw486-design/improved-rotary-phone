@@ -15,7 +15,7 @@ jobs:
       - name: Preparar www
         run: |
           mkdir -p www
-          cp index.html up.js www/
+          cp index.html www/index.html
           curl -sL https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js -o www/three.min.js
           curl -sL https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js -o www/qrcode.min.js
           sed -i 's#https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js#three.min.js#; s#https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js#qrcode.min.js#' www/index.html
